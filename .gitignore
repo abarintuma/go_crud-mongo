@@ -1,0 +1,11 @@
+.env
+
+tmp/
+bin/
+
+.exe
+
+main
+
+.vscode/
+
